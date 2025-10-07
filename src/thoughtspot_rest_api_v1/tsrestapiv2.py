@@ -740,6 +740,13 @@ class TSRestApiV2:
 
         return self.post_request(endpoint=endpoint, request=request)
 
+    def metadata_parameterize(self, request: Dict):
+        endpoint = 'metadata/parameterize'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def metadata_unparameterize(self, request: Dict):
+        endpoint = 'metadata/unparameterize'
+        return self.post_request(endpoint=endpoint, request=request)
 
 #
 # /reports/ endpoints
