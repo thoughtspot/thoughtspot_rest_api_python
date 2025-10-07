@@ -1,4 +1,12 @@
 *A simple and pythonic Python implementation of ThoughtSpot's REST APIs (both V1 and V2).*
+# LAST RELEASE NOTICE
+The 1.8.8 release will be the last under the `thoughtspot_rest_api_v1 / thoughtspot-rest-api-v1` package name. 
+
+The package will transition to just `thoughtspot_rest_api / thoughtspot-rest-api` to reflect that V2.0 API is the primary API for ThoughtSpot. All code will remain the same other than the package name changing.
+
+The repository itself will switch to a public / private mirror system at this time as well, which will break existing watching / forks.
+
+# README
 
 `thoughtspot_rest_api_v1` library implements the ThoughtSpot public REST APIs as directly as possible. It is not a "full SDK" with representation of each request and response type, but rather uses Python's Lists and Dicts for input and output.
 
