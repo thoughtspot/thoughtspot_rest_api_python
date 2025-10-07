@@ -74,7 +74,7 @@ try:
     data = ts.metadata_liveboard_data(request=req)
     print(json.dumps(data, indent=2))
 
-    # Do whatever else you'd liek with the data
+    # Do whatever else you'd like with the data
 
 except requests.exceptions.HTTPError as e:
     print(e)
