@@ -1,7 +1,7 @@
 import os
 import requests.exceptions
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 #
 # Example order of actions to "move" data and content objects

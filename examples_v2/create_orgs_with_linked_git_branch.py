@@ -2,7 +2,7 @@ import os
 import requests.exceptions
 import json
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 #
 # Example of creating the setups of Orgs linked to Git branches in GitHub for dev->test->pre_prod->prod_per_customer

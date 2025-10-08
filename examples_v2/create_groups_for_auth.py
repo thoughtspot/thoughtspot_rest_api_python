@@ -3,7 +3,7 @@ import requests.exceptions
 import json
 
 from examples.share_objects_access_control import read_only_guids
-from src.thoughtspot_rest_api_v1 import *
+from src.thoughtspot_rest_api import *
 
 #
 # Script showing creating Groups on the fly for auth purposes and assigning

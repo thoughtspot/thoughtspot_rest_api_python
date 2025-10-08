@@ -15,8 +15,8 @@ import random
 # from dotenv import load_dotenv
 # load_dotenv()
 
-from thoughtspot_rest_api_v1 import *
-#from src.thoughtspot_rest_api_v1.tsrestapiv1 import *
+from thoughtspot_rest_api import *
+#from src.thoughtspot_rest_api.tsrestapiv1 import *
 
 thoughtspot_server = os.getenv('server')        # or type in yourself
 service_acct_username = os.getenv('username')  # or type in yourself
