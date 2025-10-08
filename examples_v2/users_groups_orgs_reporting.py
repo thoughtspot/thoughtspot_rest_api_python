@@ -2,7 +2,7 @@ import os
 import requests.exceptions
 import csv
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 
 # Example functions for reporting of various counts of objects

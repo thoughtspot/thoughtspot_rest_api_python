@@ -1,7 +1,7 @@
 import os
 import requests.exceptions
 
-from src.thoughtspot_rest_api_v1 import *
+from src.thoughtspot_rest_api import *
 
 username = os.getenv('username')  # or type in yourself
 password = os.getenv('password')  # or type in yourself

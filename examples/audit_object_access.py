@@ -3,7 +3,7 @@ import json
 import requests.exceptions
 import csv
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 # You are probably better of looking at https://github.com/thoughtspot/cs_tools for more complete versions of this
 # functionality, but this shows how to use the REST APIs directly to put together various information in ways

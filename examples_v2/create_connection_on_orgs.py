@@ -2,7 +2,7 @@ import os
 import requests.exceptions
 import json
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 #
 # Example of creating a Connection on each Org in the dev->test->pre_prod->prod_per_customer deployment model

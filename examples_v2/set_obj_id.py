@@ -13,7 +13,7 @@ from urllib import parse
 import re
 from collections import Counter
 
-from src.thoughtspot_rest_api_v1 import TSRestApiV2, TSTypesV2, ReportTypes, TSRestApiV1
+from src.thoughtspot_rest_api import TSRestApiV2, TSTypesV2, ReportTypes, TSRestApiV1
 
 username = os.getenv('username')  # or type in yourself
 password = os.getenv('password')  # or type in yourself

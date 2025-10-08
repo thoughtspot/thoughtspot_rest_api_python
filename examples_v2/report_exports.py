@@ -1,7 +1,7 @@
 import os
 import requests.exceptions
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 
 username = os.getenv('username')  # or type in yourself

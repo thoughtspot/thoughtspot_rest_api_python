@@ -2,7 +2,7 @@ import os
 import json
 import requests
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 # Script to show using the /admin/ endpoints around Custom Actions
 # Specific use-case shown is making an Action available on Context Menu of every viz on a Liveboard

@@ -4,7 +4,7 @@ import requests
 from requests.exceptions import HTTPError
 import tomllib
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 #
 # Basic pattern for using Spotter / AI REST APIs:

@@ -2,7 +2,7 @@ import os
 import requests.exceptions
 import json
 
-from thoughtspot_rest_api_v1 import *
+from thoughtspot_rest_api import *
 
 #
 # Script for implementing the upcoming ABAC / JWT capabilities of the V2.0 Full Access Token REST API
