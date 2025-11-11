@@ -929,7 +929,7 @@ class TSRestApiV2:
         return self.post_request(endpoint=endpoint, request=request)
 
     def customization_custom_actions_create(self, request: Dict):
-        endpoint = 'customization/custom-actions/create'
+        endpoint = 'customization/custom-actions'
         return self.post_request(endpoint=endpoint, request=request)
 
     def customization_custom_actions_update(self, role_identifier: str, request: Dict):
@@ -1053,7 +1053,7 @@ class TSRestApiV2:
         return self.post_request(endpoint=endpoint, request=request)
 
     # Allows updating multiple values at once
-    def template_variables_values_update(self, request: Dict):
-        endpoint = 'template/variables/update'
+    def template_variables_update_values(self, request: Dict):
+        endpoint = 'template/variables/update-values'
         return self.post_request(endpoint=endpoint, request=request)
 
