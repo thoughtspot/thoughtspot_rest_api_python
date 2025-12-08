@@ -1053,7 +1053,8 @@ class TSRestApiV2:
         return self.post_request(endpoint=endpoint, request=request)
 
     # Allows updating multiple values at once
-    def template_variables_values_update(self, request: Dict):
-        endpoint = 'template/variables/update'
+    # Changed from 10.13 to 10.14, this is the new and correct endpoint
+    def template_variables_update_values(self, request: Dict):
+        endpoint = 'template/variables/update-values'
         return self.post_request(endpoint=endpoint, request=request)
 
