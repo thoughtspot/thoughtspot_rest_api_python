@@ -445,6 +445,14 @@ class TSRestApiV2:
         }
         return self.post_request(endpoint=endpoint, request=request)
 
+    def system_preferences_communication_channels_configure(self, request: Dict):
+        endpoint = 'system/preferences/communication-channels/configure'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def system_preferences_communication_channels_search(self, request: Dict):
+        endpoint = 'system/preferences/communication-channels/search'
+        return self.post_request(endpoint=endpoint, request=request)
+
     #
     # /orgs/ endpoints
     #
@@ -1058,3 +1066,6 @@ class TSRestApiV2:
         endpoint = 'template/variables/update-values'
         return self.post_request(endpoint=endpoint, request=request)
 
+#
+# webhooks endpoints
+#
