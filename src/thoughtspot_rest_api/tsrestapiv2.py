@@ -795,6 +795,15 @@ class TSRestApiV2:
         endpoint = 'security/metadata/unpublish'
         return self.post_request(endpoint=endpoint, request=request)
 
+    def security_column_rules_fetch(self, request: Dict):
+        endpoint = 'security/column/rules/fetch'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def security_column_rules_update(self, request: Dict):
+        endpoint = 'security/column/rules/update'
+        return self.post_request(endpoint=endpoint, request=request)
+
+
 #
 # /data/
 #
@@ -952,6 +961,25 @@ class TSRestApiV2:
 # /customization/email
 #
 
+    def customization_email_create(self, request: Dict):
+        endpoint = 'customization/email'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def customization_email_delete(self, request: Dict):
+        endpoint = 'customization/email/delete'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def customization_email_search(self, request: Dict):
+        endpoint = 'customization/email/search'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def customization_email_update(self, request: Dict):
+        endpoint = 'customization/email/update'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def customization_email_validate(self, request: Dict):
+        endpoint = 'customization/email/validate'
+        return self.post_request(endpoint=endpoint, request=request)
 #
 # /schedules/ endpoints
 #
