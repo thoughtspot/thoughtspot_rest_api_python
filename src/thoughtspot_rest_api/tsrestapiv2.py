@@ -1069,3 +1069,19 @@ class TSRestApiV2:
 #
 # webhooks endpoints
 #
+
+    def webhooks_create(self, request: Dict):
+        endpoint = 'webhooks/create'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def webhooks_delete(self, request: Dict):
+        endpoint = 'webhooks/delete'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def webhooks_search(self, request: Dict):
+        endpoint = 'webhooks/search'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def webhooks_update(self, webhook_identifier: str, request: Dict):
+        endpoint = f'webhooks/{webhook_identifier}/update'
+        return self.post_request(endpoint=endpoint, request=request)
