@@ -920,6 +920,28 @@ class TSRestApiV2:
         return self.post_request(endpoint=endpoint)
 
 #
+# Connection Configurations endpoints
+#
+    def connection_configurations_search(self, request: Dict):
+        endpoint = 'connection-configurations/search'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def connection_configurations_create(self, request: Dict):
+        endpoint = 'connection-configurations/create'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def connection_configurations_delete(self, request: Dict):
+        endpoint = 'connection-configurations/delete'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def connection_configurations_update(self, connection_identifier: str,
+                                         request: Dict):
+        endpoint = f'connection-configurations/{connection_identifier}/update'
+        return self.post_request(endpoint=endpoint, request=request)
+
+
+
+#
 # /roles/ endpoints
 #
     def roles_search(self, request: Dict):
@@ -1136,4 +1158,5 @@ class TSRestApiV2:
     def calendars_update(self, calendar_identifier: str, request: Dict):
         endpoint = f'calendars/{calendar_identifier}/update'
         return self.post_request(endpoint=endpoint, request=request)
+
 
