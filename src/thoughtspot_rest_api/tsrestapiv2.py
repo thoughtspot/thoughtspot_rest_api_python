@@ -1049,6 +1049,21 @@ class TSRestApiV2:
 # /ai/ endpoints
 #
 
+    def ai_agent_conversation_create(self, request: Dict):
+        endpoint = 'ai/agent/conversation/create'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def ai_data_source_suggestions_get(self, query: str):
+        endpoint = 'ai/data-source-suggestions'
+        request = {
+            "query": query
+        }
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def ai_relevant_questions(self, request: Dict):
+        endpoint = 'ai/relevant-questions/'
+        return self.post_request(endpoint=endpoint, request=request)
+
     def ai_conversation_create(self, metadata_identifier: str,
                                tokens: Optional[List[str]] = None):
         endpoint = 'ai/conversation/create'
@@ -1088,6 +1103,15 @@ class TSRestApiV2:
 
     def ai_analytical_questions(self, request: Dict):
         endpoint = 'ai/analytical-questions'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def ai_agent_converse(self, conversation_identifier: str, request: Dict):
+        endpoint = f'ai/agent/{conversation_identifier}/converse'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    # Marked as BETA in 10.15
+    def ai_agent_converse_sse(self, request: Dict):
+        endpoint = 'ai/agent/converse/sse'
         return self.post_request(endpoint=endpoint, request=request)
 
 #
