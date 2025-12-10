@@ -1113,3 +1113,27 @@ class TSRestApiV2:
     def webhooks_update(self, webhook_identifier: str, request: Dict):
         endpoint = f'webhooks/{webhook_identifier}/update'
         return self.post_request(endpoint=endpoint, request=request)
+
+#
+# custom calendars endpoints
+#
+    def calendars_create(self, request: Dict):
+        endpoint = 'calendars/create'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def calendars_delete(self, calendar_identifier: str):
+        endpoint = f'calendars/{calendar_identifier}/delete'
+        return self.post_request(endpoint=endpoint)
+
+    def calendars_generate_csv(self, request: Dict):
+        endpoint = 'calendars/generate-csv'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def calendars_search(self, request: Dict):
+        endpoint = 'calendars/search'
+        return self.post_request(endpoint=endpoint, request=request)
+
+    def calendars_update(self, calendar_identifier: str, request: Dict):
+        endpoint = f'calendars/{calendar_identifier}/update'
+        return self.post_request(endpoint=endpoint, request=request)
+
