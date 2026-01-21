@@ -4,6 +4,8 @@ The 2.N.N releases of `thoughtspot_rest_api` are a renamed continuation of the o
 
 If you are using the `thoughtspot_rest_api_v1` package, please install `thoughtspot_rest_api` and update your import statements and everything should work. All new releases will be under this package name.
 
+
+
 # README
 
 `thoughtspot_rest_api` library implements the ThoughtSpot public REST APIs as directly as possible. It is not a "full SDK" with representation of each request and response type, but rather uses Python's Lists and Dicts for input and output.
